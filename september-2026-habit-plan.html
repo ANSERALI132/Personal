@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>September 2026 — Daily Habit Plan</title>
+<style>
+  @page { size: A4 landscape; margin: 8mm; }
+  * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+  html, body { margin: 0; padding: 0; background: #ffffff; }
+  .page { width: 281mm; margin: 0 auto; }
+
+  .title-bar {
+    background: #0b1f4d;
+    color: #fff;
+    text-align: center;
+    padding: 2mm 0;
+    font-size: 13pt;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    border-radius: 2mm;
+    margin-bottom: 2mm;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 1.6mm;
+  }
+
+  .card {
+    border: 0.3mm solid #cfd6e4;
+    border-radius: 1.5mm;
+    overflow: hidden;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    height: 34mm;
+  }
+
+  .card.empty {
+    background: #f4f4f4;
+    border: 0.3mm dashed #dcdcdc;
+  }
+
+  .card.off { border-color: #e2b3ae; }
+
+  .card-header {
+    background: #1e5aa8;
+    color: #fff;
+    padding: 1.1mm 1.6mm;
+    font-size: 6.4pt;
+    line-height: 1.35;
+  }
+  .card-header .day { font-weight: bold; display: block; font-size: 7pt; }
+
+  .card.off .card-header { background: #b93327; }
+
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9mm 1.6mm;
+    font-size: 5.8pt;
+    border-top: 0.2mm solid #eee;
+    flex: 1;
+  }
+
+  .row.prayers {
+    background: #efeafb;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.6mm;
+    justify-content: center;
+  }
+  .prayers-label { font-weight: bold; color: #4a3a8a; font-size: 5.8pt; }
+  .prayers-boxes {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .prayer-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4mm;
+  }
+  .prayer-item span { font-size: 4.6pt; color: #4a3a8a; font-weight: bold; }
+
+  .box {
+    width: 2.1mm;
+    height: 2.1mm;
+    border: 0.28mm solid #555;
+    display: inline-block;
+    flex-shrink: 0;
+    background: #fff;
+  }
+
+  .row.gym { background: #e7f1ff; }
+  .row.skill { background: #e8f8ee; }
+  .row.progress { background: #fdf3d9; font-weight: bold; }
+
+  .label { font-weight: bold; }
+  .time { color: #666; font-weight: normal; }
+
+  .off-text {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #b3392e;
+    font-style: italic;
+    font-size: 6pt;
+    padding: 1mm;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="title-bar">SEPTEMBER 2026 &nbsp;—&nbsp; DAILY HABIT PLAN</div>
+
+  <div class="grid">
+
+    <!-- Row 1: Aug 31 (empty) - Sep 6 -->
+    <div class="card empty"></div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Tuesday</span>Date – 01 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Wednesday</span>Date – 02 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Thursday</span>Date – 03 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Friday</span>Date – 04 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Saturday</span>Date – 05 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card off">
+      <div class="card-header"><span class="day">Sunday — Off / Travel</span>Date – 06 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="off-text">Rest • Recover • Travel</div>
+    </div>
+
+    <!-- Row 2: Sep 7 - 13 -->
+    <div class="card">
+      <div class="card-header"><span class="day">Monday</span>Date – 07 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Tuesday</span>Date – 08 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Wednesday</span>Date – 09 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Thursday</span>Date – 10 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Friday</span>Date – 11 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Saturday</span>Date – 12 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card off">
+      <div class="card-header"><span class="day">Sunday — Off / Travel</span>Date – 13 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="off-text">Rest • Recover • Travel</div>
+    </div>
+
+    <!-- Row 3: Sep 14 - 20 -->
+    <div class="card">
+      <div class="card-header"><span class="day">Monday</span>Date – 14 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Tuesday</span>Date – 15 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Wednesday</span>Date – 16 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Thursday</span>Date – 17 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Friday</span>Date – 18 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Saturday</span>Date – 19 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card off">
+      <div class="card-header"><span class="day">Sunday — Off / Travel</span>Date – 20 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="off-text">Rest • Recover • Travel</div>
+    </div>
+
+    <!-- Row 4: Sep 21 - 27 -->
+    <div class="card">
+      <div class="card-header"><span class="day">Monday</span>Date – 21 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Tuesday</span>Date – 22 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Wednesday</span>Date – 23 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Thursday</span>Date – 24 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Friday</span>Date – 25 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Saturday</span>Date – 26 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card off">
+      <div class="card-header"><span class="day">Sunday — Off / Travel</span>Date – 27 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="off-text">Rest • Recover • Travel</div>
+    </div>
+
+    <!-- Row 5: Sep 28 - 30 + empty -->
+    <div class="card">
+      <div class="card-header"><span class="day">Monday</span>Date – 28 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Tuesday</span>Date – 29 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header"><span class="day">Wednesday</span>Date – 30 September, 2026</div>
+      <div class="row prayers">
+        <span class="prayers-label">🕌 Prayers</span>
+        <div class="prayers-boxes">
+          <div class="prayer-item"><span>Fajr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Dhuhr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Asr</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Maghrib</span><span class="box"></span></div>
+          <div class="prayer-item"><span>Isha</span><span class="box"></span></div>
+        </div>
+      </div>
+      <div class="row gym"><span class="label">Gym</span><span class="time">5am – 7am</span><span class="box"></span></div>
+      <div class="row skill"><span class="label">Skill</span><span class="time">7pm – 9pm</span><span class="box"></span></div>
+      <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
+    </div>
+
+    <div class="card empty"></div>
+    <div class="card empty"></div>
+    <div class="card empty"></div>
+    <div class="card empty"></div>
+
+  </div>
+</div>
+</body>
+</html>
