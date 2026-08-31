@@ -63,12 +63,10 @@
     min-height: 0;
   }
 
-  .card.empty {
-    background: #f4f4f4;
-    border: 0.3mm dashed #dcdcdc;
-  }
-
   .card.off { border-color: #e2b3ae; }
+
+  .grid > .card:nth-last-child(2) { grid-column: span 4; }
+  .grid > .card:nth-last-child(1) { grid-column: span 3; }
 
   .card-header {
     background: #1e5aa8;
@@ -477,15 +475,6 @@
       <div class="row progress"><span class="label">Today Progress</span><span class="box"></span></div>
     </div>
 
-    <div class="card empty"></div>
-
-    <div class="card empty"></div>
-
-    <div class="card empty"></div>
-
-    <div class="card empty"></div>
-
-    <div class="card empty"></div>
 
   </div>
 </div>
